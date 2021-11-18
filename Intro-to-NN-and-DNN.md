@@ -28,6 +28,8 @@ There are various algorithms to train a neural network, and backward propagation
 ### — Keras
 Keras is a high-level neural-networks library with a Python interface that can be run on top of major scientific computing frameworks such as TensorFlow (created by Google) or CNTK (created by Microsoft). Engineers often prefer Keras providing fast development compared to Pytorch. You can find how to build a VGG-like convolutional neural network using Kears below. To learn more about how to build a deep learning model using Keras, you can check out the original documentation.
 
+***
+
 from keras.models import Sequential
 from keras.layers import Dense, Dropout, Flatten
 from keras.layers import Conv2D, MaxPooling2D
@@ -49,11 +51,15 @@ sgd = SGD(lr=0.01, decay=1e-6, momentum=0.9, nesterov=True)
 model.compile(loss='categorical_crossentropy', optimizer=sgd)
 model.fit(x_train, y_train, batch_size=32, epochs=10)
 
+***
+
 ### — PyTorch
 PyTorch is a python-based, low-level neural-networks library built upon Facebook scientific computing framework (Torch). Its workflow is similar to Python scientific computing library (Numpy). Pytorch is highly configurable and is more popular among researchers compared to developers who don’t need complex architecture or special layer operations. You can find how to build a convolutional neural network using PyTorch below. To learn more about how to build a deep learning model using PyTorch, you can check out the original documentation.
 import torch.nn as nn
 import torch.nn.functional as F
 
+
+***
 
 class Net(nn.Module):
     def __init__(self):
@@ -67,7 +73,9 @@ class Net(nn.Module):
 
     def forward(self, x):
         x = self.pool(F.relu(self.conv1(x)))
-        x = self.pool(F.relu(self.conv2(x)))
+        x = self.pool(F.relu(se
+***
+lf.conv2(x)))
         x = torch.flatten(x, 1) 
         x = F.relu(self.fc1(x))
         x = F.relu(self.fc2(x))
@@ -76,3 +84,4 @@ class Net(nn.Module):
 
 
 net = Net()
+***
