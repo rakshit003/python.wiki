@@ -23,9 +23,11 @@ You sometimes also need to add extra pixels with pixel_intensity=0 around the bo
 
 There are various algorithms to train a neural network, and backward propagation (backpropagation) is one of them. In short, backpropagation is an algorithm that uses the gradient descent technique to calculate weights in a neural network during the training stage. In this method, the errors of outputs in comparison to the desired values are computed and proportionally (i.e., based on the current weights) propagated in a backward direction to update the network weights. The network weights are iteratively updated based on a learning rate until convergence.
 
-How to Build a Simple Deep Learning Architecture
-— Keras
+## How to Build a Simple Deep Learning Architecture
+
+### — Keras
 Keras is a high-level neural-networks library with a Python interface that can be run on top of major scientific computing frameworks such as TensorFlow (created by Google) or CNTK (created by Microsoft). Engineers often prefer Keras providing fast development compared to Pytorch. You can find how to build a VGG-like convolutional neural network using Kears below. To learn more about how to build a deep learning model using Keras, you can check out the original documentation.
+
 from keras.models import Sequential
 from keras.layers import Dense, Dropout, Flatten
 from keras.layers import Conv2D, MaxPooling2D
@@ -46,7 +48,8 @@ model.add(Dense(10, activation='softmax'))
 sgd = SGD(lr=0.01, decay=1e-6, momentum=0.9, nesterov=True)
 model.compile(loss='categorical_crossentropy', optimizer=sgd)
 model.fit(x_train, y_train, batch_size=32, epochs=10)
-— PyTorch
+
+### — PyTorch
 PyTorch is a python-based, low-level neural-networks library built upon Facebook scientific computing framework (Torch). Its workflow is similar to Python scientific computing library (Numpy). Pytorch is highly configurable and is more popular among researchers compared to developers who don’t need complex architecture or special layer operations. You can find how to build a convolutional neural network using PyTorch below. To learn more about how to build a deep learning model using PyTorch, you can check out the original documentation.
 import torch.nn as nn
 import torch.nn.functional as F
