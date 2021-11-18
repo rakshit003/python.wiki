@@ -82,6 +82,6 @@ lf.conv2(x)))
         x = self.fc3(x)
         return x
 
-
 net = Net()
+
 ***
