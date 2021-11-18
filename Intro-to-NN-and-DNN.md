@@ -14,4 +14,4 @@ There are various algorithms to train a neural network, and backward propagation
 ## What is Deep Learning?
 Deep learning is a series of machine learning methods based on special architectures of deep neural networks (neural networks with many hidden layers) that can conduct both feature extraction and classification in unison and with little human effort. The special architectures are more advanced than layers in neural networks that are simply fully connected. The special architectures are mostly built upon a concept named “capsule”. A capsule is a group of neurons in each layer that do a lot of internal computation and output a compact result representing a property of data such as Convolution. You can read more about the Convolutional Neural Network
 
-Deep learning can be a good choice when the search space is drastically vast, like playing a game like go or chess
+**Deep learning can be a good choice when the search space is drastically vast**, like playing a game like go or chess
