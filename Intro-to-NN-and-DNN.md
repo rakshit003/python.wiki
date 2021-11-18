@@ -93,3 +93,9 @@ import torch.nn.functional as F
     net = Net()
 
 ***
+
+## Stochastic gradient descent (SGD)
+It is a variation of the gradient descent technique that is more efficient for deep learning models. This method calculates the error and updates the model for each data point in the training dataset in contrary to computing error using batch data. The SGD is fast in search and offers more frequent model updates. On the other hand, the SGD results are different in each run and it has slower convergence in comparison to the standard technique.
+
+## Adam Optimizer
+We have other techniques to solve the optimization problem such as AdaGrad or Adam (Adaptive Moment Estimation). These methods are variations of gradient descent optimization that adaptively change the learning rate to ensure having a more efficient search process. In simple words, the learning rate or search step can be different for each direction in the search space as well as at each moment in time. 
